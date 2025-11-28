@@ -1,0 +1,6 @@
+ksw.c
+setup.py
+ksw.egg-info/PKG-INFO
+ksw.egg-info/SOURCES.txt
+ksw.egg-info/dependency_links.txt
+ksw.egg-info/top_level.txt

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: ksw2_module
+Version: 0.0.0
+Summary: Python implementation of ksw2 written by LiHeng
+Home-page: https://www.github.com/lh3/ksw2
+Author: Heng Li
+License: MIT
+Dynamic: author
+Dynamic: description
+Dynamic: home-page
+Dynamic: license
+Dynamic: summary
+
+Python implementation of ksw2 (Used for local and global alignment). Please visit the github pages for more details.

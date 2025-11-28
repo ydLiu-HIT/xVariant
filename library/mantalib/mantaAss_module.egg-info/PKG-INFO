@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: mantaAss_module
+Version: 0.0.0
+Summary: Python implementation of local assembly based on de Bruijn graphg
+Author: ydliu
+License: MIT
+Dynamic: author
+Dynamic: license
+Dynamic: summary

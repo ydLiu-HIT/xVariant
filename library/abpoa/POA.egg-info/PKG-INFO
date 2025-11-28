@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: POA
+Version: 0.1
+Summary: Python implementation of abPOA
+Author: ydliu, yangao007
+Author-email: ydliu@hit.edu.cn
+License: MIT
+
+Multiple sequence alignment. Please visit the github pages for more details.

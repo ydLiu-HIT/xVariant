@@ -1,0 +1,7 @@
+mantaAssembler.cpp
+mantaAssembler.hpp
+setup.py
+mantaAss_module.egg-info/PKG-INFO
+mantaAss_module.egg-info/SOURCES.txt
+mantaAss_module.egg-info/dependency_links.txt
+mantaAss_module.egg-info/top_level.txt

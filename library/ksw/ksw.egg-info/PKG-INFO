@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: ksw
+Version: 0.1
+Summary: Python implementation of ksw used in bwa
+Author: ydliu
+Author-email: ydliu@hit.edu.cn
+License: MIT
+
+Python implementation of ksw algorithm(Used for local and global alignment). Please visit the github pages for more details.

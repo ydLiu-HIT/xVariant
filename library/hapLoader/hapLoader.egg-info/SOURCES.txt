@@ -1,0 +1,11 @@
+haplotype_index.cpp
+haplotype_index.hpp
+setup.py
+tools.cpp
+tools.hpp
+utils.c
+utils.h
+hapLoader.egg-info/PKG-INFO
+hapLoader.egg-info/SOURCES.txt
+hapLoader.egg-info/dependency_links.txt
+hapLoader.egg-info/top_level.txt

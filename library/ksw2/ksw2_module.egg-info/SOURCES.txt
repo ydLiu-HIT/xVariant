@@ -1,0 +1,11 @@
+ksw2.c
+ksw2.h
+ksw2_dispatch.c
+ksw2_extd2_sse.c
+ksw2_extz2_sse.c
+ksw2_ll_sse.c
+setup.py
+ksw2_module.egg-info/PKG-INFO
+ksw2_module.egg-info/SOURCES.txt
+ksw2_module.egg-info/dependency_links.txt
+ksw2_module.egg-info/top_level.txt
